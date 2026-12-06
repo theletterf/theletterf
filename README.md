@@ -1,11 +1,11 @@
 ## Latest blog posts
 
 <!-- BLOG-POSTS:START -->
+- [Protecting Docs Taste at Scale](https://passo.uno/protecting-docs-taste-wtd-australia-2026/) - December 05, 2026
 - [Letter to a junior technical writer](https://passo.uno/letter-to-a-junior-tech-writer/) - November 27, 2026
 - [Rethinking the tech writing portfolio in the AI age](https://passo.uno/tech-writing-portfolio-howto/) - October 29, 2026
 - [Conventions used on this site](https://passo.uno/conventions/) - October 28, 2026
 - [Living House: Adaptive UI and docs using in-browser inference](https://passo.uno/adaptive-ui-docs-using-llms/) - October 23, 2026
-- [Episode XI of Phase One: Why docs still need an owner, with CT Smith](https://passo.uno/episode-xi-phase-one-ct-smith-wtfm-docs-owner/) - October 19, 2026
 <!-- BLOG-POSTS:END -->
 
 ## My personal projects
