@@ -11,9 +11,9 @@
 ## My personal projects
 
 <!-- GITHUB-ACTIVITY:START -->
-- **[annamo](https://github.com/theletterf/annamo)**: Released [SimBarna 2026.12.31.0122](https://github.com/theletterf/annamo/releases/tag/v2026.12.31.0122) (December 31, 2026)
-- **[annamo](https://github.com/theletterf/annamo)**: [afb75e9](https://github.com/theletterf/annamo/commit/afb75e9c60d3a962f6a89868ac0c806908aa3117fd7bd92b01445017c28f8f74) - Furnish every Barcelona room in 3D at street level (#177) (December 31, 2026)
-- **[annamo](https://github.com/theletterf/annamo)**: Released [SimBarna 2026.12.31.0035](https://github.com/theletterf/annamo/releases/tag/v2026.12.31.0035) (December 30, 2026)
-- **[annamo](https://github.com/theletterf/annamo)**: [9346164](https://github.com/theletterf/annamo/commit/9346164fb2306aca188e6702590c6be46791c58aa81318dae3eea3222d2b5b6c) - Merge pull request #179 from theletterf/claude/project-thread-5c2onx (December 30, 2026)
-- **[annamo](https://github.com/theletterf/annamo)**: [5c06974](https://github.com/theletterf/annamo/commit/5c06974429ca6bcbcdc2f50e1bf5b6407243c8566529af3b9267a4fa4145613f) - Move Barcelona's paving and harbor boats into its own folder (nothing changes in the game) (December 30, 2026)
+- **[annamo](https://github.com/theletterf/annamo)**: Released [SimBarna 2026.12.31.2253](https://github.com/theletterf/annamo/releases/tag/v2026.12.31.2253) (December 31, 2026)
+- **[annamo](https://github.com/theletterf/annamo)**: [fa6f7c6](https://github.com/theletterf/annamo/commit/fa6f7c66f330fdb0948800a393d757c0fc3bcefc777070683142cc2813fd4ac3) - Merge pull request #216 from theletterf/claude/project-thread-xsbohk (December 31, 2026)
+- **[annamo](https://github.com/theletterf/annamo)**: [5cd0a6f](https://github.com/theletterf/annamo/commit/5cd0a6fead8abdbf40ff8f5961c776a8a5d0a564be3ed8fb9370373d94a76cb0) - Changing vehicle at night no longer stalls on the scooter's headlamp (December 31, 2026)
+- **[annamo](https://github.com/theletterf/annamo)**: Released [SimBarna 2026.12.31.2230](https://github.com/theletterf/annamo/releases/tag/v2026.12.31.2230) (December 31, 2026)
+- **[annamo](https://github.com/theletterf/annamo)**: [12b60ca](https://github.com/theletterf/annamo/commit/12b60ca58446f21d7c91bb5cea7efea4636713c4538c7c42bfc22afad8f5a2b1) - Merge pull request #214 from theletterf/claude/roofs-light (December 31, 2026)
 <!-- GITHUB-ACTIVITY:END -->
