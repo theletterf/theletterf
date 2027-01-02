@@ -11,9 +11,9 @@
 ## My personal projects
 
 <!-- GITHUB-ACTIVITY:START -->
-- **[annamo](https://github.com/theletterf/annamo)**: Released [SimBarna 2026.12.31.2253](https://github.com/theletterf/annamo/releases/tag/v2026.12.31.2253) (December 31, 2026)
-- **[annamo](https://github.com/theletterf/annamo)**: [fa6f7c6](https://github.com/theletterf/annamo/commit/fa6f7c66f330fdb0948800a393d757c0fc3bcefc777070683142cc2813fd4ac3) - Merge pull request #216 from theletterf/claude/project-thread-xsbohk (December 31, 2026)
-- **[annamo](https://github.com/theletterf/annamo)**: [5cd0a6f](https://github.com/theletterf/annamo/commit/5cd0a6fead8abdbf40ff8f5961c776a8a5d0a564be3ed8fb9370373d94a76cb0) - Changing vehicle at night no longer stalls on the scooter's headlamp (December 31, 2026)
-- **[annamo](https://github.com/theletterf/annamo)**: Released [SimBarna 2026.12.31.2230](https://github.com/theletterf/annamo/releases/tag/v2026.12.31.2230) (December 31, 2026)
-- **[annamo](https://github.com/theletterf/annamo)**: [12b60ca](https://github.com/theletterf/annamo/commit/12b60ca58446f21d7c91bb5cea7efea4636713c4538c7c42bfc22afad8f5a2b1) - Merge pull request #214 from theletterf/claude/roofs-light (December 31, 2026)
+- **[annamo](https://github.com/theletterf/annamo)**: Released [SimBarna 2027.01.01.2347](https://github.com/theletterf/annamo/releases/tag/v2027.01.01.2347) (January 01, 2027)
+- **[annamo](https://github.com/theletterf/annamo)**: Released [SimBarna 2027.01.01.2348](https://github.com/theletterf/annamo/releases/tag/v2027.01.01.2348) (January 01, 2027)
+- **[annamo](https://github.com/theletterf/annamo)**: [fe9ac45](https://github.com/theletterf/annamo/commit/fe9ac455047d57288c23fc93ae299f0858b8208413f754b24b233bb111bf30a1) - Merge pull request #229 from theletterf/claude/project-thread-l2ruj1 (January 01, 2027)
+- **[annamo](https://github.com/theletterf/annamo)**: [82a09e6](https://github.com/theletterf/annamo/commit/82a09e6db7d931fd224240f2657f298aefed196e7e9ee9865c62a5e043f35ec2) - Merge pull request #262 from theletterf/claude/project-thread-tvrsky (January 01, 2027)
+- **[annamo](https://github.com/theletterf/annamo)**: Released [SimBarna 2027.01.01.2332](https://github.com/theletterf/annamo/releases/tag/v2027.01.01.2332) (January 01, 2027)
 <!-- GITHUB-ACTIVITY:END -->
